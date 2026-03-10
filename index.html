@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI驱动的全栈开发服务 | 专业定制开发</title>
+  <meta name="description" content="提供AI驱动的网站开发、小程序开发、智能体搭建、自动化脚本等全栈开发服务，高效交付，品质保障。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">&lt;AI/&gt;</span>
+        <span class="logo-text">DevStudio</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#services" class="nav-link">服务项目</a></li>
+        <li><a href="#portfolio" class="nav-link">作品展示</a></li>
+        <li><a href="#process" class="nav-link">工作流程</a></li>
+        <li><a href="#about" class="nav-link">关于我</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">联系我</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero 首屏 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-particles" id="heroParticles"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">全栈开发 · AI赋能 · 高效交付</p>
+      <h1 class="hero-title">
+        <span class="title-line">AI 驱动的</span>
+        <span class="title-line gradient-text">全栈开发服务</span>
+      </h1>
+      <p class="hero-desc">从创意到落地，用 AI 技术加速您的数字化转型。<br>网站开发 / 小程序 / 智能体 / 自动化工具 — 一站式解决方案。</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">查看服务</a>
+        <a href="#contact" class="btn btn-outline">联系我</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">完成项目</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="30">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">满意客户</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="99">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">好评率</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>向下滚动</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- 服务项目 -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SERVICES</span>
+        <h2 class="section-title">服务项目</h2>
+        <p class="section-desc">提供全方位的 AI + 开发解决方案，满足您的各种数字化需求</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5a17.92 17.92 0 0 1-8.716-2.247m0 0A8.966 8.966 0 0 1 3 12c0-1.264.26-2.467.73-3.558"/>
+            </svg>
+          </div>
+          <h3 class="service-title">网站定制开发</h3>
+          <p class="service-desc">企业官网、落地页、电商网站等，响应式设计，SEO 优化，现代化技术栈打造。</p>
+          <ul class="service-tags">
+            <li>响应式</li><li>SEO</li><li>高性能</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-6 18h6"/>
+            </svg>
+          </div>
+          <h3 class="service-title">小程序开发</h3>
+          <p class="service-desc">微信小程序、支付宝小程序开发，从需求分析到上线运营，全流程服务。</p>
+          <ul class="service-tags">
+            <li>微信</li><li>支付宝</li><li>跨平台</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">AI 智能体搭建</h3>
+          <p class="service-desc">基于大语言模型的智能客服、知识库助手、内容生成工具等 AI 应用定制开发。</p>
+          <ul class="service-tags">
+            <li>LLM</li><li>RAG</li><li>Agent</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">自动化脚本/工具</h3>
+          <p class="service-desc">办公自动化、数据采集、批量处理等脚本工具开发，提升您的工作效率。</p>
+          <ul class="service-tags">
+            <li>Python</li><li>自动化</li><li>效率</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">数据处理与分析</h3>
+          <p class="service-desc">数据清洗、可视化报表、BI 看板开发，让数据驱动您的业务决策。</p>
+          <ul class="service-tags">
+            <li>可视化</li><li>报表</li><li>BI</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42"/>
+            </svg>
+          </div>
+          <h3 class="service-title">UI/UX 设计</h3>
+          <p class="service-desc">界面设计、交互原型、设计系统搭建，打造美观易用的用户体验。</p>
+          <ul class="service-tags">
+            <li>Figma</li><li>原型</li><li>设计系统</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品展示 -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PORTFOLIO</span>
+        <h2 class="section-title">作品展示</h2>
+        <p class="section-desc">精选项目案例，展示真实开发能力与交付品质</p>
+      </div>
+      <div class="portfolio-grid">
+        <!-- 案例 1 -->
+        <div class="portfolio-card" data-aos="fade-up">
+          <div class="portfolio-thumb">
+            <div class="thumb-placeholder" style="--hue: 220;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582"/>
+              </svg>
+            </div>
+            <div class="portfolio-overlay">
+              <button class="btn-view" data-project="0">查看详情</button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>企业官网全栈开发</h3>
+            <p>为科技公司打造的现代化品牌官网，包含多语言支持与 CMS 后台管理系统。</p>
+            <div class="portfolio-tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>响应式</span><span>CMS</span>
+            </div>
+          </div>
+        </div>
+        <!-- 案例 2 -->
+        <div class="portfolio-card" data-aos="fade-up">
+          <div class="portfolio-thumb">
+            <div class="thumb-placeholder" style="--hue: 270;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/>
+              </svg>
+            </div>
+            <div class="portfolio-overlay">
+              <button class="btn-view" data-project="1">查看详情</button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>AI 智能客服系统</h3>
+            <p>基于大语言模型的企业级智能客服，支持多轮对话、知识库检索与工单自动流转。</p>
+            <div class="portfolio-tags">
+              <span>LLM</span><span>RAG</span><span>Python</span><span>API</span>
+            </div>
+          </div>
+        </div>
+        <!-- 案例 3 -->
+        <div class="portfolio-card" data-aos="fade-up">
+          <div class="portfolio-thumb">
+            <div class="thumb-placeholder" style="--hue: 180;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-6 18h6"/>
+              </svg>
+            </div>
+            <div class="portfolio-overlay">
+              <button class="btn-view" data-project="2">查看详情</button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>电商小程序</h3>
+            <p>微信小程序电商平台，涵盖商品展示、购物车、支付、订单管理全流程。</p>
+            <div class="portfolio-tags">
+              <span>微信小程序</span><span>云开发</span><span>支付</span>
+            </div>
+          </div>
+        </div>
+        <!-- 案例 4 -->
+        <div class="portfolio-card" data-aos="fade-up">
+          <div class="portfolio-thumb">
+            <div class="thumb-placeholder" style="--hue: 320;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/>
+              </svg>
+            </div>
+            <div class="portfolio-overlay">
+              <button class="btn-view" data-project="3">查看详情</button>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>数据可视化看板</h3>
+            <p>企业运营数据实时看板，集成多数据源，支持自定义图表与自动报告生成。</p>
+            <div class="portfolio-tags">
+              <span>数据可视化</span><span>ECharts</span><span>实时</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目详情弹窗 -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- 工作流程 -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PROCESS</span>
+        <h2 class="section-title">工作流程</h2>
+        <p class="section-desc">清晰透明的合作流程，让每一步都在您的掌控之中</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step" data-aos="fade-right">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"/>
+              </svg>
+            </div>
+            <h3>需求沟通</h3>
+            <p>深入了解您的业务场景与具体需求，明确项目目标、功能范围与交付标准。</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/>
+              </svg>
+            </div>
+            <h3>方案设计</h3>
+            <p>制定技术方案与原型设计，确认开发路线图，确保双方对最终效果达成共识。</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-right">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/>
+              </svg>
+            </div>
+            <h3>开发交付</h3>
+            <p>高效开发与持续交付，定期同步进度，确保按时按质完成项目。</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/>
+              </svg>
+            </div>
+            <h3>售后维护</h3>
+            <p>提供项目上线后的技术支持与维护服务，快速响应问题，保障稳定运行。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ABOUT</span>
+        <h2 class="section-title">关于我</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-text" data-aos="fade-right">
+          <h3>全栈开发者 / AI 技术爱好者</h3>
+          <p>专注于 Web 全栈开发与 AI 应用落地，擅长将前沿 AI 技术与实际业务场景相结合。拥有丰富的项目经验，能独立完成从需求分析、UI 设计到前后端开发的全流程工作。</p>
+          <p>坚信"<strong>好的技术应该让事情变简单</strong>"，致力于用高效、简洁的方案帮助客户解决实际问题。</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">&#9889;</span>
+              <div>
+                <strong>快速响应</strong>
+                <p>消息通常 1 小时内回复</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">&#128640;</span>
+              <div>
+                <strong>高效交付</strong>
+                <p>AI 辅助开发，效率提升 3-5 倍</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">&#128170;</span>
+              <div>
+                <strong>品质保障</strong>
+                <p>代码规范，文档完善，售后无忧</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-skills" data-aos="fade-left">
+          <h4>技能栈</h4>
+          <div class="skills-group">
+            <h5>前端开发</h5>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Vue.js</span>
+              <span class="skill-tag">React</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h5>后端 & 数据库</h5>
+            <div class="skill-tags">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Redis</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h5>AI & 工具</h5>
+            <div class="skill-tags">
+              <span class="skill-tag highlight">Claude API</span>
+              <span class="skill-tag highlight">GPT API</span>
+              <span class="skill-tag highlight">LangChain</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Linux</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h5>小程序 & 移动端</h5>
+            <div class="skill-tags">
+              <span class="skill-tag">微信小程序</span>
+              <span class="skill-tag">uni-app</span>
+              <span class="skill-tag">Taro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CONTACT</span>
+        <h2 class="section-title">联系我</h2>
+        <p class="section-desc">期待与您合作，开启下一个精彩项目</p>
+      </div>
+      <div class="contact-content">
+        <form class="contact-form" id="contactForm" data-aos="fade-right">
+          <div class="form-group">
+            <label for="name">您的称呼</label>
+            <input type="text" id="name" name="name" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="example@email.com">
+            </div>
+            <div class="form-group">
+              <label for="wechat">微信号</label>
+              <input type="text" id="wechat" name="wechat" placeholder="请输入您的微信号">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="projectType">项目类型</label>
+            <select id="projectType" name="projectType">
+              <option value="">请选择项目类型</option>
+              <option value="website">网站开发</option>
+              <option value="miniprogram">小程序开发</option>
+              <option value="ai">AI 智能体搭建</option>
+              <option value="automation">自动化脚本/工具</option>
+              <option value="data">数据处理与分析</option>
+              <option value="design">UI/UX 设计</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="budget">预算范围</label>
+            <select id="budget" name="budget">
+              <option value="">请选择预算范围</option>
+              <option value="lt1k">1000 元以下</option>
+              <option value="1k-3k">1000 - 3000 元</option>
+              <option value="3k-5k">3000 - 5000 元</option>
+              <option value="5k-10k">5000 - 10000 元</option>
+              <option value="gt10k">10000 元以上</option>
+              <option value="discuss">面议</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">项目描述</label>
+            <textarea id="message" name="message" rows="4" placeholder="请简要描述您的项目需求..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">提交需求</button>
+          <p class="form-note">* 提交后我会通过微信或QQ尽快联系您</p>
+        </form>
+        <div class="contact-info" data-aos="fade-left">
+          <div class="contact-card">
+            <h4>直接联系</h4>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348ZM5.785 5.991a.935.935 0 0 1 0 1.87.935.935 0 0 1 0-1.87Zm5.812 0a.935.935 0 0 1 0 1.87.935.935 0 0 1 0-1.87Z"/>
+                    <path d="M23.578 14.382c0-3.256-3.236-5.896-7.138-5.896-3.903 0-7.138 2.64-7.138 5.896 0 3.256 3.235 5.897 7.138 5.897.75 0 1.475-.107 2.16-.305a.67.67 0 0 1 .553.074l1.46.854a.244.244 0 0 0 .127.042.222.222 0 0 0 .223-.223c0-.054-.022-.108-.037-.162l-.3-1.133a.458.458 0 0 1 .163-.51c1.44-1.075 2.79-2.79 2.79-4.534Zm-9.578-.784a.748.748 0 0 1 0-1.496.748.748 0 0 1 0 1.496Zm4.88 0a.748.748 0 0 1 0-1.496.748.748 0 0 1 0 1.496Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="method-label">微信</span>
+                  <span class="method-value">----kiss1kom</span>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.003 2C6.486 2 2.003 6.15 2.003 11.247c0 2.68 1.217 5.09 3.16 6.746L4.5 21.5l4.012-2.18a11.05 11.05 0 0 0 3.49.558c5.518 0 10-4.15 10-9.247S17.521 2 12.003 2Zm4.538 12.457c-.195.55-1.127 1.05-1.574 1.118-.447.068-.857.2-2.882-.601-2.442-.966-4.005-3.428-4.127-3.588-.12-.16-.988-1.316-.988-2.51 0-1.193.624-1.78.845-2.024.221-.243.483-.304.644-.304.16 0 .322.002.462.008.149.007.349-.057.546.417.2.483.686 1.672.746 1.793.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.252.312-.36.42-.12.12-.244.248-.105.487.14.24.62 1.023 1.332 1.657.914.815 1.685 1.068 1.925 1.188.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.393.656 1.632.775.24.12.4.18.46.28.06.1.06.56-.135 1.1Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="method-label">QQ</span>
+                  <span class="method-value">3349118404</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card platform-card">
+            <h4>服务平台</h4>
+            <a href="#" class="platform-link" target="_blank" rel="noopener">
+              <span class="platform-icon">&#128055;</span>
+              <div>
+                <strong>猪八戒网店铺</strong>
+                <p>点击访问我的服务主页</p>
+              </div>
+              <span class="link-arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="contact-card">
+            <h4>响应时间</h4>
+            <p class="response-info">通常在 <strong>1 小时内</strong> 回复您的消息<br>工作时间：每天 9:00 - 22:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">&lt;AI/&gt;</span>
+          <span class="logo-text">DevStudio</span>
+        </div>
+        <p class="footer-copy">&copy; 2024 - 2026 AI DevStudio. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#services">服务</a>
+          <a href="#portfolio">作品</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M4.5 15.75l7.5-7.5 7.5 7.5"/>
+    </svg>
+  </button>
+
+  <!-- 表单成功提示 -->
+  <div class="toast" id="toast">
+    <div class="toast-content">
+      <span class="toast-icon">&#10003;</span>
+      <span class="toast-msg">提交成功！我会尽快联系您~</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
