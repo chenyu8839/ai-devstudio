@@ -282,23 +282,28 @@
   function setupContactForm() {
     if (!contactForm) return;
 
-    contactForm.addEventListener('submit', function (e) {
-      e.preventDefault();
+    // Check if user just returned from successful submission
+    if (window.location.search.indexOf('submitted=true') !== -1) {
+      // Clean up URL
+      window.history.replaceState({}, '', window.location.pathname);
+      // Scroll to contact section and show toast
+      setTimeout(function () {
+        var contactSection = document.getElementById('contact');
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        showToast();
+      }, 500);
+    }
 
-      // Gather form data (demo only)
-      var formData = new FormData(contactForm);
-      var data = {};
-      formData.forEach(function (value, key) {
-        data[key] = value;
-      });
-
-      console.log('Form submitted:', data);
-
-      // Show success toast
-      showToast();
-
-      // Reset form
-      contactForm.reset();
+    // Form submits naturally via POST to FormSubmit.co
+    // Add a loading state on submit button
+    contactForm.addEventListener('submit', function () {
+      var btn = contactForm.querySelector('button[type="submit"]');
+      if (btn) {
+        btn.textContent = '提交中...';
+        btn.disabled = true;
+      }
     });
   }
 
